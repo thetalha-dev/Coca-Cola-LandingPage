@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Template</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            position: relative;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                135deg,
+                #f5f5f5 0%,
+                #ffffff 25%,
+                #f0f8ff 50%,
+                #ffffff 75%,
+                #f5f5f5 100%
+            );
+            background-size: 400% 400%;
+            animation: smoothGradient 20s ease infinite;
+            z-index: -2;
+        }
+        
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                45deg,
+                rgb(255, 96, 247) 0%,
+                rgb(255, 243, 80) 25%,
+                rgba(0, 162, 255, 0.801) 50%,
+                rgb(255, 255, 255) 75%,
+                rgb(255, 0, 0) 100%
+            );
+            background-size: 400% 400%;
+            animation: smoothGradient 25s ease infinite;
+            z-index: -1;
+            opacity: 0.6;
+        }
+        .custom-outline-btn {
+            background-color: transparent;
+            color: black;
+            outline: none;
+            border: 2px solid black;
+            transition: background-color .3s ease, color .3s ease;
+            margin-top: 15px;
+        }
+        
+        .custom-outline-btn:hover {
+            background-color: black;
+            color: white;
+        }
+        
+        /* Smooth Gradient Animation Keyframes - Official Coca-Cola Style */
+        @keyframes smoothGradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        @keyframes subtlePulse {
+            0%, 100% {
+                opacity: 0.5;
+            }
+            50% {
+                opacity: 0.8;
+            }
+        }
+        
+        .animated-gradient-bg {
+            padding: 60px 20px;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            background: #ffffff;
+        }
+        
+        .animated-gradient-bg::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(
+                from 0deg,
+                #ff6b6b,
+                #4ecdc4,
+                #45b7d1,
+                #f7b731,
+                #ee5a6f,
+                #ff6b6b
+            );
+            animation: circularRotate 10s linear infinite;
+            z-index: 0;
+            opacity: 0.3;
+        }
+        
+        .animated-gradient-bg::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        .animated-gradient-bg > * {
+            position: relative;
+            z-index: 2;
+        }
+        /*  */
+        /*  */
+    </style>
+</head>
+
+<body>
+    <div class="overflow-hidden">
+        <!-- Navbar -->
+        <div class="" style="background-color: #ffffff00;">
+            <nav class="navbar navbar-expand-lg " style="background-color: #ffffff00;">
+                <div class="container ">
+                    <a class="navbar-brand" href="#">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/icons/the-coca-cola-company-logo.svg" alt="">
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse flex-grow-0" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Our Company</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Brands</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Careers</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Media Center</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Investor</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <i class="fa-solid fa-globe"></i>
+                        <i class="fa-solid fa-wheelchair"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!-- Navbar -->
+
+        <!-- Slider -->
+        <div id="carouselExampleIndicators" class="carousel slide container p-0 px-2 pt-2 pt-lg-5" style="background-color: transparent;">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner rounded-4">
+                <div class="carousel-item active">
+                    <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/star-wars-desktop.jpg/width1960.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/30-billion-dollar-brands-desktop.jpg/width1960.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/carousel/2025/november/CCTM_Holiday_Homepage_Carousel_1360x700%20.png/width1960.png" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <!-- Slider -->
+
+        <!-- Purpose & Company Section -->
+        <div class="container pt-0 mt-3 text-center text-lg-start pt-lg-5 mt-lg-5" style="background-color: #ffffff; padding: 60px 20px; border-radius: 20px; margin-bottom: 30px;">
+            <!--  -->
+            <div class="row mx-auto" style="">
+                <!--  -->
+                <div class="col-12">
+                    <h1 class="fw-bolder" style="font-size: 35px; padding-bottom: 30px;">Our Purpose & Company Vision
+                    </h1>
+                </div>
+                <!--  -->
+                <div class="row p-0 m-0" style="">
+                    <div class="col-12 col-lg-6 ">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/visualmaking.jpg/width1960.jpg" class="w-100 rounded-4 object-fit-cover img-fluid" alt="" style="height: auto; min-height: 450px; max-height: 450px;">
+                        <div class="pt-4 px-2 row d-flex align-items-center text-start justify-content-between">
+                            <div class="col-lg-10 col-12">
+                                <h1 style="font-size: 25px; font-weight: bolder;">Who We Are</h1>
+                                <p class="fw-medium mt-2 mt-lg-4" style="font-size: 20px;">Learn about our company's purpose and vision.
+                                </p>
+                            </div>
+                            <div class="col-lg-2 col-12 d-flex align-items-center justify-content-start justify-content-lg-end mb-5  mt-1 mt-lg-3">
+                                <div class="text-center p-3 bg-dark text-light rounded-5">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--  -->
+                    <!--  -->
+                    <div class="col-12 col-lg-6">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/visualmaking2.jpg/width1960.jpg" class="w-100 rounded-4 object-fit-cover img-fluid" alt="" style="height: auto; min-height: 450px; max-height: 450px;">
+                        <div class="pt-4 px-2 row d-flex align-items-start text-start justify-content-between">
+                            <div class="col-lg-10 col-12">
+                                <h1 style="font-size: 25px; font-weight: bolder;">Letter to Employees from Chairman and CEO James Quincey</h1>
+                                <p class="fw-medium mt-2 mt-lg-4" style="font-size: 20px;">Purpose sits at the heart of The Coca‑Cola Company’s business strategy. Learn more about our purpose and company vision in a letter the company’s top executive shared with employees worldwide</p>
+                            </div>
+                            <div class="col-lg-2 col-12 d-flex align-items-center justify-content-start mt-1 mt-lg-3 justify-content-lg-end">
+                                <div class="text-center p-3 bg-dark text-light rounded-5">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--  -->
+                </div>
+            </div>
+            <!--  -->
+        </div>
+        <!-- Purpose & Company Section -->
+
+        <!-- The Freshest News Section -->
+        <div class="container" style="padding: 80px 20px; background-color: #ffffff; border-radius: 20px; margin-bottom: 30px;">
+            <div class="row">
+                <div class="col-12 col-lg-6">
+                    <h2 class="text-center text-lg-start" style="font-weight: bolder; font-size: 50px;">
+                        The Freshest News
+                    </h2>
+                </div>
+                <div class="col-12 col-lg-6 d-flex gap-3 align-items-center justify-content-between px-4 justify-content-lg-end">
+                    <div class="text-center p-3 bg-dark text-light rounded-5">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </div>
+                    <div class="text-center p-3 bg-dark text-light rounded-5">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4 gap-4 gap-lg-0">
+                <!-- 1 -->
+                <div class="col-12 col-lg-4">
+                    <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/fy-2024.jpg/width1960.jpg" class="rounded-4 w-100 object-fit-cover" style="height: 450px;" alt="">
+                    <div class="row mt-3" style="padding: 0px 5px;">
+                        <div class="col-6">
+                            <h4 class="text-danger" style="font-size: 20px; margin-top: 10px;">Media Center</h4>
+                        </div>
+                        <div class="col-6 align-items-center d-flex justify-content-end">
+                            <div class="d-flex gap-3 align-items-center">
+                                <i class="fa-regular fa-clock p-0 m-0"></i>
+                                <h6 class="p-0 m-0">4 min Read</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-1 pt-2">
+                        <h5 style="font-size: 20px; font-weight: 700;" class="mb-2">Coca‑Cola Reports Second Quarter 2025 Results and Updates Full Year Guidance</h5 class="mb-3">
+                        <p style="font-size: 17px; font-weight: 500;">Coca‑Cola Reports Second Quarter 2025 Results and Updates Full Year Guidance</p>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="col-12 col-lg-4">
+                    <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/cannes-article.jpg/width1960.jpg" class="rounded-4 w-100 object-fit-cover" style="height: 450px;" alt="">
+                    <div class="row mt-3" style="padding: 0px 5px;">
+                        <div class="col-6">
+                            <h4 class="text-success" style="font-size: 20px; margin-top: 10px;">Media Center</h4>
+                        </div>
+                        <div class="col-6 align-items-center d-flex justify-content-end">
+                            <div class="d-flex gap-3 align-items-center">
+                                <i class="fa-regular fa-clock p-0 m-0"></i>
+                                <h6 class="p-0 m-0">10 min read</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-1 pt-2">
+                        <h5 style="font-size: 20px; font-weight: 700;" class="mb-2">The Coca‑Cola Company Delivers Big at Cannes with 13 Wins Across Global Campaigns</h5 class="mb-3">
+                        <p style="font-size: 17px; font-weight: 500;">Coca‑Cola® and Powerade® campaigns from around the world took home 13 awards at the 2025 Cannes Lions International Festival of Creativity, the world’s premier showcase of creative excellence and effectiveness.</p>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="col-12 col-lg-4">
+                    <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/orange-cream.jpg/width1960.jpg" class="rounded-4 w-100 object-fit-cover" style="height: 450px;" alt="">
+                    <div class="row mt-3" style="padding: 0px 5px;">
+                        <div class="col-6">
+                            <h4 class="text-warning" style="font-size: 20px; margin-top: 10px;">Media Center</h4>
+                        </div>
+                        <div class="col-6 align-items-center d-flex justify-content-end">
+                            <div class="d-flex gap-3 align-items-center">
+                                <i class="fa-regular fa-clock p-0 m-0"></i>
+                                <h6 class="p-0 m-0">3.5 min Read</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-1 pt-2">
+                        <h5 style="font-size: 20px; font-weight: 700;" class="mb-2">A flavor twist you can't resist</h5 class="mb-3">
+                        <p style="font-size: 17px; font-weight: 500;">We All Scream for Orange Cream’: Coca‑Cola Drops Retro-Inspired Flavor Innovation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <button class="custom-outline-btn rounded-5 border-1 border-black fw-bold" style="outline: none; padding: 12px 100px; ">
+                        See All News
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- The Freshest News Section -->
+
+        <!-- Unleash Your Potential Section -->
+        <div class="container pt-0 mt-3 text-center text-lg-start pt-lg-5 mt-lg-5" style="max-width: 1150px; background-color: #ffffff; padding: 60px 20px; border-radius: 20px; margin-bottom: 30px;">
+            <!--  -->
+            <div class="row mx-auto">
+                <!--  -->
+                <div class="col-12">
+                    <h1 class="fw-bolder" style="font-size: 35px; padding-bottom: 30px;">Unleash Your Potential
+                    </h1>
+                </div>
+                <!-- 1 -->
+                <div class="row">
+                    <div class="col-sm-6 mb-3 mb-sm-0">
+                        <div class="card bg-transparent border-0">
+                            <div class="card-body p-0">
+                                <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/groupcoca.jpg/width1960.jpg" alt="" class="w-100 rounded-4">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center">
+                        <div class="card bg-transparent border-0">
+                            <div class="card-body">
+                                <h1 class="card-title fw-bolder mb-3">Refresh Your Career</h1>
+                                <p class="card-text fw-medium mb-5 w-75">We're the change-making company. And change starts with you. Transformative training. Unbottled opportunities. It's time to twist the cap off your talent and unleash it on our world.</p>
+                                <a href="#" class="custom-outline-btn px-5 py-3 rounded-5 fw-bolder text-decoration-none">Explore
+                                    more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="row pt-4">
+                <div class="col-sm-6 mb-3 mb-sm-0 order-2">
+                    <div class="card bg-transparent  border-0">
+                        <div class="card-body p-0">
+                            <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/groupgirls.jpg/width1960.jpg" alt="" class="w-100 rounded-4">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 d-flex align-items-center order-1">
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body">
+                            <h1 class="card-title fw-bolder mb-3">Refresh Your Career</h1>
+                            <p class="card-text fw-medium mb-5 w-75">We're the change-making company. And change starts with you. Transformative training. Unbottled opportunities. It's time to twist the cap off your talent and unleash it on our world.</p>
+                            <a href="#" class="custom-outline-btn px-5 py-3 rounded-5 fw-bolder text-decoration-none">Explore
+                                more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Unleash Your Potential Section -->
+
+        <!-- Say "Hi" to the Team Section -->
+
+        <div class="container pt-0 mt-3 text-center text-lg-start pt-lg-5 mt-lg-5" style="background-color: #ffffff; padding: 60px 20px; border-radius: 20px; margin-bottom: 30px;">
+            <!--  -->
+            <div class="row mx-auto" style="">
+                <!-- Say "Hi" to the Team -->
+                <div class="col-12">
+                    <h1 class="fw-bolder text-center" style="font-size: 35px; padding-bottom: 30px;">Say "Hi" to the Team
+                    </h1>
+                </div>
+                <!--  -->
+
+                <div class="row p-0 mt-" style="">
+                    <div class="col-6 col-lg-2  d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco1.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco2.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco3.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco4.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco5.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco6.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                </div>
+                <div class="row p-0 mt-3 mb-5" style="">
+                    <div class="col-6 col-lg-2  d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco1.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco2.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco3.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco4.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco5.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                    <div class="col-6 col-lg-2 d-flex align-items-center">
+                        <img src="https://www.coca-colacompany.com/content/dam/company/us/en/homepage/homepage-images/images/Hicoco6.png/width1960.png" class="img-fluid" style="width: 100px;" alt="">
+                    </div>
+                    <!--  -->
+                </div>
+            </div>
+            <!--  -->
+        </div>
+
+        <!-- Say "Hi" to the Team Section -->
+
+        <!-- Footer -->
+        <footer style="background-color: #000000; color: #ffffff; padding: 60px 0 30px 0; position: relative; overflow: hidden;">
+            <!-- Gradient overlay for bottom right -->
+            <div style="position: absolute; bottom: -10%; right: -10%; width: 250px; height: 250px; background: linear-gradient(135deg, yellow 0%, pink 50%, red 100%); pointer-events: none; border-radius: 500px; filter: blur(100px);"></div>
+            
+            <div class="container" style="position: relative; z-index: 1;">
+                <!-- Top Section: Logo and Location Selector -->
+                <div class="row align-items-center mb-4 pb-3" style="border-bottom: 1px solid rgba(255, 255, 255, 0.3);">
+                    <div class="col-12 col-md-6 mb-3 mb-md-0">
+                        <div style="font-size: 24px; font-weight: 400;">
+                            <img src="https://www.coca-colacompany.com/content/dam/company/us/en/the-coca-cola-company-logo-white.svg" height="40" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 text-md-end">
+                        <button style="background-color: transparent; border: 1px solid rgba(255, 255, 255, 0.5); color: #ffffff; padding: 8px 16px; border-radius: 5px; font-size: 14px; display: inline-flex; align-items: center; gap: 8px;">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>United States | English</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Navigation Links Section -->
+                <div class="row mb-4 pb-4" style="border-bottom: 1px solid rgba(255, 255, 255, 0.3);">
+                    <!-- About Us Column -->
+                    <div class="col-12 col-md-4 mb-4 mb-md-0">
+                        <h6 style="font-size: 14px; font-weight: 600; letter-spacing: 1px; margin-bottom: 20px; color: #ffffff;">ABOUT US</h6>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Media Center</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">The Coca-Cola Foundation</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Investors</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Policies and Practices</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Careers</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Need Help Column -->
+                    <div class="col-12 col-md-4 mb-4 mb-md-0">
+                        <h6 style="font-size: 14px; font-weight: 600; letter-spacing: 1px; margin-bottom: 20px; color: #ffffff;">NEED HELP?</h6>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">FAQ</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Contact Us</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">International</a>
+                            </li>
+                        </ul>
+                        
+                        <!-- Social Media Icons -->
+                        <div class="mt-4 d-flex gap-3">
+                            <a href="#" style="width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; text-decoration: none; transition: all 0.3s;" onmouseover="this.style.borderColor='#ffffff'; this.style.backgroundColor='rgba(255,255,255,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.5)'; this.style.backgroundColor='transparent'">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="#" style="width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; text-decoration: none; transition: all 0.3s;" onmouseover="this.style.borderColor='#ffffff'; this.style.backgroundColor='rgba(255,255,255,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.5)'; this.style.backgroundColor='transparent'">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" style="width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; text-decoration: none; transition: all 0.3s;" onmouseover="this.style.borderColor='#ffffff'; this.style.backgroundColor='rgba(255,255,255,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.5)'; this.style.backgroundColor='transparent'">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" style="width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; text-decoration: none; transition: all 0.3s;" onmouseover="this.style.borderColor='#ffffff'; this.style.backgroundColor='rgba(255,255,255,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.5)'; this.style.backgroundColor='transparent'">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Policies Column -->
+                    <div class="col-12 col-md-4">
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Privacy Policy</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Cookies Policy</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Cookies Settings</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Notice at Collection</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Do Not Sell or Share My Personal Information</a>
+                            </li>
+                            <li style="margin-bottom: 12px;">
+                                <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Terms of Service</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bottom Section: Copyright -->
+                <div class="row pt-3" style="border-top: 1px solid rgba(255, 255, 255, 0.3);">
+                    <div class="col-12 text-end">
+                        <p style="color: #ffffff; font-size: 14px; margin: 0;">© 2025 TheTalhaDev Company. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Footer -->
+        <!--  -->
+        <!--  -->
+    </div>
+
+    <!--  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
